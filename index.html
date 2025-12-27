@@ -1,0 +1,2239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Макар Карамов | Юный IT-специалист</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto+Mono:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Макар Карамов</a>
+            <button class="menu-btn" id="menuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#goals">Цели</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Герой-секция -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Привет, я <span class="highlight">Макар</span></h1>
+                <h2 class="hero-subtitle">Юный IT-специалист из Каменск-Уральского</h2>
+                <p class="hero-text">Мне 11 лет. Я создаю цифровые миры и учусь решать реальные задачи с помощью кода. Моя цель — превратить хобби в профессию.</p>
+                <div class="hero-badges">
+                    <span class="badge"><i class="fas fa-code"></i> Программист</span>
+                    <span class="badge"><i class="fas fa-gamepad"></i> Гейм-девелопер</span>
+                    <span class="badge"><i class="fas fa-graduation-cap"></i> Ученик KIBERone</span>
+                </div>
+                <a href="#projects" class="btn">Мои проекты <i class="fas fa-arrow-down"></i></a>
+            </div>
+            <div class="hero-image">
+                <div class="code-animation">
+                    <pre><code id="codeSnippet">// Макар создаёт мир в Roblox
+function createWorld() {
+    const world = new RobloxWorld();
+    world.addCreativity();
+    world.addLogic();
+    return world;
+}
+
+const myProject = createWorld();
+myProject.launch();</code></pre>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Обо мне -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">Обо мне</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Город</h3>
+                    <p>Каменск-Уральский</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <h3>Возраст</h3>
+                    <p>11 лет</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <h3>Образование</h3>
+                    <p>Ученик школы программирования <strong>KIBERone</strong></p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Миссия</h3>
+                    <p>Создаю цифровые миры и учусь решать реальные задачи с помощью кода</p>
+                </div>
+            </div>
+            <p class="about-text">Меня зовут Макар. Мой главный интерес — это технологии и то, как с их помощью можно создавать что-то новое. Мне нравится не просто играть в игры, а понимать, как они устроены изнутри, и создавать свои миры. Я уверен, что программирование — это самый полезный навык в XXI веке.</p>
+        </div>
+    </section>
+
+    <!-- Навыки -->
+    <section id="skills" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Мои навыки</h2>
+            <p class="section-subtitle">Технологии, которые я уже изучил и применяю</p>
+            
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python</h3>
+                    <p>Основы синтаксиса, переменные, циклы, условия. Пишу консольные программы и скрипты.</p>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>C#</h3>
+                    <p>Изучал основы — главный язык для создания игр в Unity (отличная основа для будущего).</p>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Vibe Coding & AI</h3>
+                    <p>Работа в визуальных средах программирования и базовые принципы искусственного интеллекта.</p>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML + CSS</h3>
+                    <p>Создаю структуру веб-страниц и стилизую их. Знаю теги, классы, селекторы.</p>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Нейросети</h3>
+                    <p>Изучал, как они работают, и пробовал применять в проектах (генерация текста, изображений).</p>
+                </div>
+                
+                <div class="skill-card highlight-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Roblox Studio</h3>
+                    <p><strong>Мой ключевой навык!</strong> Создаю игры, карты, пропсы. Понимаю логику 3D-пространства и геймдизайн.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Проекты -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Мои проекты</h2>
+            <p class="section-subtitle">Реальные и учебные работы, которые я создал</p>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Первая карта в Roblox</h3>
+                        <span class="project-badge">Roblox Studio</span>
+                    </div>
+                    <div class="project-body">
+                        <p><strong>Задача:</strong> Освоить базовый интерфейс Roblox Studio и создать локацию для игры с друзьями.</p>
+                        <p><strong>Что делал:</strong> Смоделировал ландшафт, расставил препятствия и объекты, настроил спавн игроков.</p>
+                        <p><strong>Результат:</strong> Карта работает, на ней можно играть. Понял основы 3D-моделирования и логики игрового мира.</p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Веб-страница про мой город</h3>
+                        <span class="project-badge">HTML/CSS</span>
+                    </div>
+                    <div class="project-body">
+                        <p><strong>Задача:</strong> Использовать знания HTML/CSS на практике.</p>
+                        <p><strong>Что делал:</strong> Написал разметку страницы о Каменск-Уральском, добавил заголовки, текст, изображения, стилизовал с помощью CSS.</p>
+                        <p><strong>Результат:</strong> Получилась первая рабочая веб-страница, которая открывается в браузере.</p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Нейросеть для генерации идей</h3>
+                        <span class="project-badge">AI</span>
+                    </div>
+                    <div class="project-body">
+                        <p><strong>Задача:</strong> Применить современные инструменты для творчества.</p>
+                        <p><strong>Что делал:</strong> Использовал нейросеть, чтобы получить описание персонажа или сюжета для будущей игры в Roblox.</p>
+                        <p><strong>Результат:</strong> Нейросеть предложила 10 уникальных идей, одну из которых я начал прорабатывать в Roblox Studio.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="projects-cta">
+                <p>Сейчас я работаю над новой игрой в Roblox с механикой "обеги препятствия за время"!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Цели и мечты -->
+    <section id="goals" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Мои цели и мечты</h2>
+            
+            <div class="goals-container">
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="goal-content">
+                        <h3>Ближайшая цель</h3>
+                        <p>Разработать полноценную мини-игру в Roblox с простой механикой и выложить её в общий доступ.</p>
+                    </div>
+                </div>
+                
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <div class="goal-content">
+                        <h3>Глобальная цель</h3>
+                        <p>Стать профессиональным гейм-девелопером или IT-предпринимателем.</p>
+                    </div>
+                </div>
+                
+                <div class="dreams-section">
+                    <h3 class="dreams-title">Мои мечты-цели</h3>
+                    <div class="dreams-grid">
+                        <div class="dream-card">
+                            <div class="dream-icon">
+                                <i class="fas fa-laptop"></i>
+                            </div>
+                            <h4>Мощный игровой ноутбук</h4>
+                            <p>Чтобы работать в более требовательных программах для геймдева (Unity, Unreal Engine) и не ограничивать себя в творчестве.</p>
+                            <div class="progress-bar">
+                                <div class="progress" id="laptopProgress"></div>
+                            </div>
+                            <button class="btn-small" onclick="addProgress('laptop')">+10% к мечте</button>
+                        </div>
+                        
+                        <div class="dream-card">
+                            <div class="dream-icon">
+                                <i class="fas fa-motorcycle"></i>
+                            </div>
+                            <h4>Питбайк</h4>
+                            <p>Чтобы понимать не только виртуальную, но и реальную скорость, чувствовать адреналин и иметь хобби, которое отрывает от компьютера.</p>
+                            <div class="progress-bar">
+                                <div class="progress" id="bikeProgress"></div>
+                            </div>
+                            <button class="btn-small" onclick="addProgress('bike')">+10% к мечте</button>
+                        </div>
+                    </div>
+                    <p class="dreams-note">Нажимай на кнопки, чтобы приблизить мечты! (Это просто анимация)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <p class="section-subtitle">Для предложений о совместных проектах, участии в конкурсах или обмена опытом</p>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Школа программирования</h3>
+                            <p>KIBERone Каменск-Уральский</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Мотивация</h3>
+                            <p>Я умею быстро учиться, искать информацию, работать в команде и не бросать сложную задачу, пока не найду решение.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-message">
+                    <h3>Отправить сообщение</h3>
+                    <p>Это демо-форма. В реальном сайте она будет подключена к почте.</p>
+                    
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Ваш email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder="Ваше сообщение..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Отправить <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                    
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Макар Карамов</div>
+                <p class="footer-text">Юный IT-специалист • Программист • Гейм-девелопер</p>
+                <p class="footer-quote">"Код — это суперсилия современности. Я учусь управлять ими."</p>
+                
+                <div class="footer-social">
+                    <div class="social-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="social-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <div class="social-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                </div>
+                
+                <p class="footer-copyright">© 2023 Макар Карамов. Сайт создан с использованием HTML, CSS и JavaScript.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+2. Файл style.css
+css
+/* Сброс и базовые стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #6C63FF;
+    --secondary: #36D1DC;
+    --dark: #2A2D43;
+    --light: #F8F9FA;
+    --gray: #6C757D;
+    --success: #4CAF50;
+    --warning: #FFC107;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    color: var(--dark);
+    background-color: white;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 80px 0;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--dark);
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    border-radius: 2px;
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.1rem;
+    color: var(--gray);
+    margin-bottom: 60px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.bg-light {
+    background-color: var(--light);
+}
+
+/* Навигация */
+.navbar {
+    background-color: white;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 600;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--dark);
+    cursor: pointer;
+}
+
+/* Герой секция */
+.hero {
+    padding: 150px 0 80px;
+    background: linear-gradient(135deg, #f5f7ff 0%, #e3e6ff 100%);
+}
+
+.hero .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.hero-content {
+    flex: 1;
+    min-width: 300px;
+    padding-right: 40px;
+}
+
+.hero-title {
+    font-size: 3.2rem;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.highlight {
+    color: var(--primary);
+    position: relative;
+}
+
+.highlight::after {
+    content: '';
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background-color: rgba(108, 99, 255, 0.2);
+    z-index: -1;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    color: var(--gray);
+    margin-bottom: 25px;
+    font-weight: 400;
+}
+
+.hero-text {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: var(--dark);
+}
+
+.hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.badge {
+    background-color: white;
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--primary);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    color: white;
+    padding: 14px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 6px 15px rgba(108, 99, 255, 0.3);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(108, 99, 255, 0.4);
+}
+
+.btn-small {
+    display: inline-block;
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.btn-small:hover {
+    transform: translateY(-2px);
+}
+
+.hero-image {
+    flex: 1;
+    min-width: 300px;
+}
+
+.code-animation {
+    background-color: var(--dark);
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    font-family: 'Roboto Mono', monospace;
+    color: #f8f8f2;
+    overflow: hidden;
+}
+
+.code-animation pre {
+    margin: 0;
+    overflow-x: auto;
+}
+
+.code-animation code {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Обо мне */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.about-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-10px);
+}
+
+.about-icon {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.about-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.about-card p {
+    color: var(--gray);
+}
+
+.about-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+    color: var(--dark);
+}
+
+/* Навыки */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.skill-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+.highlight-card {
+    border: 2px solid var(--primary);
+    position: relative;
+    overflow: hidden;
+}
+
+.highlight-card::before {
+    content: '★ Лучший навык';
+    position: absolute;
+    top: 10px;
+    right: -30px;
+    background-color: var(--primary);
+    color: white;
+    padding: 5px 35px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    transform: rotate(45deg);
+}
+
+.skill-icon {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.skill-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: var(--gray);
+}
+
+/* Проекты */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.project-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+.project-header {
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.project-header h3 {
+    font-size: 1.3rem;
+    margin: 0;
+}
+
+.project-badge {
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.project-body {
+    padding: 25px;
+}
+
+.project-body p {
+    margin-bottom: 15px;
+    color: var(--dark);
+}
+
+.project-body strong {
+    color: var(--primary);
+}
+
+.projects-cta {
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-top: 30px;
+}
+
+/* Цели */
+.goals-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.goal-card {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.goal-icon {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-right: 25px;
+}
+
+.goal-content h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.dreams-section {
+    margin-top: 60px;
+}
+
+.dreams-title {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--dark);
+}
+
+.dreams-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.dream-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.dream-card:hover {
+    transform: translateY(-5px);
+}
+
+.dream-icon {
+    font-size: 3rem;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.dream-card h4 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.dream-card p {
+    color: var(--gray);
+    margin-bottom: 20px;
+}
+
+.progress-bar {
+    height: 12px;
+    background-color: #e9ecef;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    border-radius: 6px;
+    width: 30%;
+    transition: width 0.5s;
+}
+
+.dreams-note {
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--gray);
+    margin-top: 20px;
+    font-style: italic;
+}
+
+/* Контакты */
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 50px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+}
+
+.contact-icon {
+    font-size: 2rem;
+    color: var(--primary);
+    margin-right: 20px;
+    margin-top: 5px;
+}
+
+.contact-text h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.contact-text p {
+    color: var(--gray);
+}
+
+.contact-message {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.contact-message h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.contact-message > p {
+    color: var(--gray);
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+.form-message {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-align: center;
+    display: none;
+}
+
+.form-message.success {
+    background-color: rgba(76, 175, 80, 0.1);
+    color: var(--success);
+    display: block;
+}
+
+.form-message.error {
+    background-color: rgba(255, 87, 87, 0.1);
+    color: #ff5757;
+    display: block;
+}
+
+/* Футер */
+.footer {
+    background-color: var(--dark);
+    color: white;
+    padding: 60px 0 30px;
+    text-align: center;
+}
+
+.footer-logo {
+    font-size: 2rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.footer-text {
+    font-size: 1.1rem;
+    color: #bbb;
+    margin-bottom: 15px;
+}
+
+.footer-quote {
+    font-style: italic;
+    color: #aaa;
+    margin-bottom: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.social-icon {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    transition: background-color 0.3s;
+}
+
+.social-icon:hover {
+    background-color: var(--primary);
+}
+
+.footer-copyright {
+    color: #888;
+    font-size: 0.9rem;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Адаптивность */
+@media (max-width: 992px) {
+    .hero .container {
+        flex-direction: column;
+    }
+    
+    .hero-content {
+        padding-right: 0;
+        margin-bottom: 50px;
+        text-align: center;
+    }
+    
+    .hero-badges {
+        justify-content: center;
+    }
+    
+    .section-title {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        flex-direction: column;
+        padding: 20px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    }
+    
+    .nav-links.active {
+        display: flex;
+    }
+    
+    .nav-links li {
+        margin: 10px 0;
+    }
+    
+    .menu-btn {
+        display: block;
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.3rem;
+    }
+    
+    .section {
+        padding: 60px 0;
+    }
+    
+    .goal-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .goal-icon {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .about-grid,
+    .skills-grid,
+    .projects-grid,
+    .dreams-grid {
+        grid-template-columns: 1fr;
+    }
+}
+3. Файл script.js
+javascript
+// Мобильное меню
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+
+menuBtn.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+});
+
+// Закрытие<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Макар Карамов | Юный IT-специалист</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto+Mono:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Макар Карамов</a>
+            <button class="menu-btn" id="menuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#goals">Цели</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Герой-секция -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Привет, я <span class="highlight">Макар</span></h1>
+                <h2 class="hero-subtitle">Юный IT-специалист из Каменск-Уральского</h2>
+                <p class="hero-text">Мне 11 лет. Я создаю цифровые миры и учусь решать реальные задачи с помощью кода. Моя цель — превратить хобби в профессию.</p>
+                <div class="hero-badges">
+                    <span class="badge"><i class="fas fa-code"></i> Программист</span>
+                    <span class="badge"><i class="fas fa-gamepad"></i> Гейм-девелопер</span>
+                    <span class="badge"><i class="fas fa-graduation-cap"></i> Ученик KIBERone</span>
+                </div>
+                <a href="#projects" class="btn">Мои проекты <i class="fas fa-arrow-down"></i></a>
+            </div>
+            <div class="hero-image">
+                <div class="code-animation">
+                    <pre><code id="codeSnippet">// Макар создаёт мир в Roblox
+function createWorld() {
+    const world = new RobloxWorld();
+    world.addCreativity();
+    world.addLogic();
+    return world;
+}
+
+const myProject = createWorld();
+myProject.launch();</code></pre>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Обо мне -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">Обо мне</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Город</h3>
+                    <p>Каменск-Уральский</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <h3>Возраст</h3>
+                    <p>11 лет</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <h3>Образование</h3>
+                    <p>Ученик школы программирования <strong>KIBERone</strong></p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Миссия</h3>
+                    <p>Создаю цифровые миры и учусь решать реальные задачи с помощью кода</p>
+                </div>
+            </div>
+            <p class="about-text">Меня зовут Макар. Мой главный интерес — это технологии и то, как с их помощью можно создавать что-то новое. Мне нравится не просто играть в игры, а понимать, как они устроены изнутри, и создавать свои миры. Я уверен, что программирование — это самый полезный навык в XXI веке.</p>
+        </div>
+    </section>
+
+    <!-- Навыки -->
+    <section id="skills" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Мои навыки</h2>
+            <p class="section-subtitle">Технологии, которые я уже изучил и применяю</p>
+            
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python</h3>
+                    <p>Основы синтаксиса, переменные, циклы, условия. Пишу консольные программы и скрипты.</p>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>C#</h3>
+                    <p>Изучал основы — главный язык для создания игр в Unity (отличная основа для будущего).</p>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Vibe Coding & AI</h3>
+                    <p>Работа в визуальных средах программирования и базовые принципы искусственного интеллекта.</p>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML + CSS</h3>
+                    <p>Создаю структуру веб-страниц и стилизую их. Знаю теги, классы, селекторы.</p>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Нейросети</h3>
+                    <p>Изучал, как они работают, и пробовал применять в проектах (генерация текста, изображений).</p>
+                </div>
+                
+                <div class="skill-card highlight-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Roblox Studio</h3>
+                    <p><strong>Мой ключевой навык!</strong> Создаю игры, карты, пропсы. Понимаю логику 3D-пространства и геймдизайн.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Проекты -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Мои проекты</h2>
+            <p class="section-subtitle">Реальные и учебные работы, которые я создал</p>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Первая карта в Roblox</h3>
+                        <span class="project-badge">Roblox Studio</span>
+                    </div>
+                    <div class="project-body">
+                        <p><strong>Задача:</strong> Освоить базовый интерфейс Roblox Studio и создать локацию для игры с друзьями.</p>
+                        <p><strong>Что делал:</strong> Смоделировал ландшафт, расставил препятствия и объекты, настроил спавн игроков.</p>
+                        <p><strong>Результат:</strong> Карта работает, на ней можно играть. Понял основы 3D-моделирования и логики игрового мира.</p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Веб-страница про мой город</h3>
+                        <span class="project-badge">HTML/CSS</span>
+                    </div>
+                    <div class="project-body">
+                        <p><strong>Задача:</strong> Использовать знания HTML/CSS на практике.</p>
+                        <p><strong>Что делал:</strong> Написал разметку страницы о Каменск-Уральском, добавил заголовки, текст, изображения, стилизовал с помощью CSS.</p>
+                        <p><strong>Результат:</strong> Получилась первая рабочая веб-страница, которая открывается в браузере.</p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Нейросеть для генерации идей</h3>
+                        <span class="project-badge">AI</span>
+                    </div>
+                    <div class="project-body">
+                        <p><strong>Задача:</strong> Применить современные инструменты для творчества.</p>
+                        <p><strong>Что делал:</strong> Использовал нейросеть, чтобы получить описание персонажа или сюжета для будущей игры в Roblox.</p>
+                        <p><strong>Результат:</strong> Нейросеть предложила 10 уникальных идей, одну из которых я начал прорабатывать в Roblox Studio.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="projects-cta">
+                <p>Сейчас я работаю над новой игрой в Roblox с механикой "обеги препятствия за время"!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Цели и мечты -->
+    <section id="goals" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Мои цели и мечты</h2>
+            
+            <div class="goals-container">
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="goal-content">
+                        <h3>Ближайшая цель</h3>
+                        <p>Разработать полноценную мини-игру в Roblox с простой механикой и выложить её в общий доступ.</p>
+                    </div>
+                </div>
+                
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <div class="goal-content">
+                        <h3>Глобальная цель</h3>
+                        <p>Стать профессиональным гейм-девелопером или IT-предпринимателем.</p>
+                    </div>
+                </div>
+                
+                <div class="dreams-section">
+                    <h3 class="dreams-title">Мои мечты-цели</h3>
+                    <div class="dreams-grid">
+                        <div class="dream-card">
+                            <div class="dream-icon">
+                                <i class="fas fa-laptop"></i>
+                            </div>
+                            <h4>Мощный игровой ноутбук</h4>
+                            <p>Чтобы работать в более требовательных программах для геймдева (Unity, Unreal Engine) и не ограничивать себя в творчестве.</p>
+                            <div class="progress-bar">
+                                <div class="progress" id="laptopProgress"></div>
+                            </div>
+                            <button class="btn-small" onclick="addProgress('laptop')">+10% к мечте</button>
+                        </div>
+                        
+                        <div class="dream-card">
+                            <div class="dream-icon">
+                                <i class="fas fa-motorcycle"></i>
+                            </div>
+                            <h4>Питбайк</h4>
+                            <p>Чтобы понимать не только виртуальную, но и реальную скорость, чувствовать адреналин и иметь хобби, которое отрывает от компьютера.</p>
+                            <div class="progress-bar">
+                                <div class="progress" id="bikeProgress"></div>
+                            </div>
+                            <button class="btn-small" onclick="addProgress('bike')">+10% к мечте</button>
+                        </div>
+                    </div>
+                    <p class="dreams-note">Нажимай на кнопки, чтобы приблизить мечты! (Это просто анимация)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <p class="section-subtitle">Для предложений о совместных проектах, участии в конкурсах или обмена опытом</p>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Школа программирования</h3>
+                            <p>KIBERone Каменск-Уральский</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Мотивация</h3>
+                            <p>Я умею быстро учиться, искать информацию, работать в команде и не бросать сложную задачу, пока не найду решение.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-message">
+                    <h3>Отправить сообщение</h3>
+                    <p>Это демо-форма. В реальном сайте она будет подключена к почте.</p>
+                    
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Ваш email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder="Ваше сообщение..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Отправить <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                    
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Макар Карамов</div>
+                <p class="footer-text">Юный IT-специалист • Программист • Гейм-девелопер</p>
+                <p class="footer-quote">"Код — это суперсилия современности. Я учусь управлять ими."</p>
+                
+                <div class="footer-social">
+                    <div class="social-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="social-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <div class="social-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                </div>
+                
+                <p class="footer-copyright">© 2023 Макар Карамов. Сайт создан с использованием HTML, CSS и JavaScript.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+2. Файл style.css
+css
+/* Сброс и базовые стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #6C63FF;
+    --secondary: #36D1DC;
+    --dark: #2A2D43;
+    --light: #F8F9FA;
+    --gray: #6C757D;
+    --success: #4CAF50;
+    --warning: #FFC107;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    color: var(--dark);
+    background-color: white;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 80px 0;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--dark);
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    border-radius: 2px;
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.1rem;
+    color: var(--gray);
+    margin-bottom: 60px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.bg-light {
+    background-color: var(--light);
+}
+
+/* Навигация */
+.navbar {
+    background-color: white;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 600;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--dark);
+    cursor: pointer;
+}
+
+/* Герой секция */
+.hero {
+    padding: 150px 0 80px;
+    background: linear-gradient(135deg, #f5f7ff 0%, #e3e6ff 100%);
+}
+
+.hero .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.hero-content {
+    flex: 1;
+    min-width: 300px;
+    padding-right: 40px;
+}
+
+.hero-title {
+    font-size: 3.2rem;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.highlight {
+    color: var(--primary);
+    position: relative;
+}
+
+.highlight::after {
+    content: '';
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background-color: rgba(108, 99, 255, 0.2);
+    z-index: -1;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    color: var(--gray);
+    margin-bottom: 25px;
+    font-weight: 400;
+}
+
+.hero-text {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: var(--dark);
+}
+
+.hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.badge {
+    background-color: white;
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--primary);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    color: white;
+    padding: 14px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 6px 15px rgba(108, 99, 255, 0.3);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(108, 99, 255, 0.4);
+}
+
+.btn-small {
+    display: inline-block;
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.btn-small:hover {
+    transform: translateY(-2px);
+}
+
+.hero-image {
+    flex: 1;
+    min-width: 300px;
+}
+
+.code-animation {
+    background-color: var(--dark);
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    font-family: 'Roboto Mono', monospace;
+    color: #f8f8f2;
+    overflow: hidden;
+}
+
+.code-animation pre {
+    margin: 0;
+    overflow-x: auto;
+}
+
+.code-animation code {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Обо мне */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.about-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-10px);
+}
+
+.about-icon {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.about-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.about-card p {
+    color: var(--gray);
+}
+
+.about-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+    color: var(--dark);
+}
+
+/* Навыки */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.skill-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+.highlight-card {
+    border: 2px solid var(--primary);
+    position: relative;
+    overflow: hidden;
+}
+
+.highlight-card::before {
+    content: '★ Лучший навык';
+    position: absolute;
+    top: 10px;
+    right: -30px;
+    background-color: var(--primary);
+    color: white;
+    padding: 5px 35px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    transform: rotate(45deg);
+}
+
+.skill-icon {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.skill-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: var(--gray);
+}
+
+/* Проекты */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.project-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+.project-header {
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.project-header h3 {
+    font-size: 1.3rem;
+    margin: 0;
+}
+
+.project-badge {
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.project-body {
+    padding: 25px;
+}
+
+.project-body p {
+    margin-bottom: 15px;
+    color: var(--dark);
+}
+
+.project-body strong {
+    color: var(--primary);
+}
+
+.projects-cta {
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-top: 30px;
+}
+
+/* Цели */
+.goals-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.goal-card {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.goal-icon {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-right: 25px;
+}
+
+.goal-content h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.dreams-section {
+    margin-top: 60px;
+}
+
+.dreams-title {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--dark);
+}
+
+.dreams-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.dream-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.dream-card:hover {
+    transform: translateY(-5px);
+}
+
+.dream-icon {
+    font-size: 3rem;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.dream-card h4 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.dream-card p {
+    color: var(--gray);
+    margin-bottom: 20px;
+}
+
+.progress-bar {
+    height: 12px;
+    background-color: #e9ecef;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    border-radius: 6px;
+    width: 30%;
+    transition: width 0.5s;
+}
+
+.dreams-note {
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--gray);
+    margin-top: 20px;
+    font-style: italic;
+}
+
+/* Контакты */
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 50px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+}
+
+.contact-icon {
+    font-size: 2rem;
+    color: var(--primary);
+    margin-right: 20px;
+    margin-top: 5px;
+}
+
+.contact-text h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.contact-text p {
+    color: var(--gray);
+}
+
+.contact-message {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.contact-message h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.contact-message > p {
+    color: var(--gray);
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+.form-message {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-align: center;
+    display: none;
+}
+
+.form-message.success {
+    background-color: rgba(76, 175, 80, 0.1);
+    color: var(--success);
+    display: block;
+}
+
+.form-message.error {
+    background-color: rgba(255, 87, 87, 0.1);
+    color: #ff5757;
+    display: block;
+}
+
+/* Футер */
+.footer {
+    background-color: var(--dark);
+    color: white;
+    padding: 60px 0 30px;
+    text-align: center;
+}
+
+.footer-logo {
+    font-size: 2rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.footer-text {
+    font-size: 1.1rem;
+    color: #bbb;
+    margin-bottom: 15px;
+}
+
+.footer-quote {
+    font-style: italic;
+    color: #aaa;
+    margin-bottom: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.social-icon {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    transition: background-color 0.3s;
+}
+
+.social-icon:hover {
+    background-color: var(--primary);
+}
+
+.footer-copyright {
+    color: #888;
+    font-size: 0.9rem;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Адаптивность */
+@media (max-width: 992px) {
+    .hero .container {
+        flex-direction: column;
+    }
+    
+    .hero-content {
+        padding-right: 0;
+        margin-bottom: 50px;
+        text-align: center;
+    }
+    
+    .hero-badges {
+        justify-content: center;
+    }
+    
+    .section-title {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        flex-direction: column;
+        padding: 20px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    }
+    
+    .nav-links.active {
+        display: flex;
+    }
+    
+    .nav-links li {
+        margin: 10px 0;
+    }
+    
+    .menu-btn {
+        display: block;
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.3rem;
+    }
+    
+    .section {
+        padding: 60px 0;
+    }
+    
+    .goal-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .goal-icon {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .about-grid,
+    .skills-grid,
+    .projects-grid,
+    .dreams-grid {
+        grid-template-columns: 1fr;
+    }
+}
+3. Файл script.js
+javascript
+// Мобильное меню
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+
+menuBtn.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+});
+
+// Закрытие
